@@ -1,0 +1,14 @@
+# Secretos: token del bot, WiFi, claves
+include/secrets.h
+
+# Compilacion de PlatformIO
+.pio/
+.vscode/
+
+# Notas personales (no son parte del proyecto)
+freelance/
+
+# Varios
+*.log
+.DS_Store
+Thumbs.db
